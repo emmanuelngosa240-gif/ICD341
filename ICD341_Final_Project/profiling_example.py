@@ -11,3 +11,4 @@ if __name__ == "__main__":
     # Create dummy data so the function has something to process
     data = np.random.normal(size=1_000_000)
     calculate_statistics(data)
+    
